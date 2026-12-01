@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Design/Icon/AppIcon-light-preview.png" width="120" alt="SwimSec app icon">
+  <img src="Images/AppIcon-light-preview.png" width="120" alt="SwimSec app icon">
 </p>
 
 <h1 align="center">SwimSec</h1>
@@ -16,11 +16,11 @@
 </p>
 
 <p align="center">
-  <img src="AppStore_Screenshots/261003-Screen0_Shots.png" width="260" alt="SwimSec clock with four coloured hands on a white dial">
+  <img src="Images/261003-Screen0_Shots.png" width="260" alt="SwimSec clock with four coloured hands on a white dial">
   &nbsp;
-  <img src="AppStore_Screenshots/261003-Screen1_Shots.png" width="260" alt="Three phones showing the clock with a coloured tail behind a different hand">
+  <img src="Images/261003-Screen1_Shots.png" width="260" alt="Three phones showing the clock with a coloured tail behind a different hand">
   &nbsp;
-  <img src="AppStore_Screenshots/261003_Screen1%2B2_Shots.png" width="260" alt="The clock with a yellow tail, and the settings screen">
+  <img src="Images/261003_Screen1%2B2_Shots.png" width="260" alt="The clock with a yellow tail, and the settings screen">
 </p>
 
 ## What it does
