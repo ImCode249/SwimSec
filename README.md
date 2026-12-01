@@ -10,18 +10,21 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇ Download the latest release</b></a>
-  &nbsp;·&nbsp;
-  <a href="../../releases">All releases</a>
-</p>
-
-<p align="center">
   <img src="Images/261003-Screen0_Shots.png" width="260" alt="SwimSec clock with four coloured hands on a white dial">
   &nbsp;
   <img src="Images/261003-Screen1_Shots.png" width="260" alt="Three phones showing the clock with a coloured tail behind a different hand">
   &nbsp;
   <img src="Images/261003_Screen1%2B2_Shots.png" width="260" alt="The clock with a yellow tail, and the settings screen">
 </p>
+
+> [!IMPORTANT]
+> ## 🤖 This repository only provides the Android APK for self-installation
+> There is no Google Play listing for the Android version. Download the **APK** from the [**Releases page**](../../releases/latest) and install it on your phone yourself. Android will ask you to allow installing apps from this source.
+>
+> ## 🍎 On an iPhone? Get it from the App Store
+> The iPhone version is **not** installed from here. Install it from the App Store:
+>
+> ### [**⬇ SwimSec on the App Store**](https://apps.apple.com/app/idXXXXXXXXXX)
 
 ## What it does
 
@@ -33,11 +36,9 @@ SwimSec turns your phone into a swim-training pace clock. The dial has 60 stroke
 - **Several phones, one time.** The clock follows the phone's own time, so phones set to automatic time stay in sync with each other.
 - **Clear on the deck.** A plain white face with bold, high-contrast marks.
 
-## Download
+## Get it
 
-Builds are published on the [Releases page](../../releases/latest).
-
-| Platform | App | Requires |
-| --- | --- | --- |
-| iPhone | SwimSec | iOS 17.6 or later |
-| Android | SwimDroid | Android 15 or later |
+| Platform | App | Requires | How to install |
+| --- | --- | --- | --- |
+| Android | SwimDroid | Android 15 or later | Download the APK from the [Releases page](../../releases/latest) and install it yourself |
+| iPhone | SwimSec | iOS 17.6 or later | [App Store](https://apps.apple.com/app/idXXXXXXXXXX) |
