@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Images/AppIcon-light-preview.png" width="120" alt="SwimSec app icon">
+  <img src="docs/Images/AppIcon-light-preview.png" width="120" alt="SwimSec app icon">
 </p>
 
 <h1 align="center">SwimSec</h1>
@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <img src="Images/261003-Screen0_Shots.png" width="260" alt="SwimSec clock with four coloured hands on a white dial">
+  <img src="docs/Images/261003-Screen0_Shots.png" width="260" alt="SwimSec clock with four coloured hands on a white dial">
   &nbsp;
-  <img src="Images/261003-Screen1_Shots.png" width="260" alt="Three phones showing the clock with a coloured tail behind a different hand">
+  <img src="docs/Images/261003-Screen1_Shots.png" width="260" alt="Three phones showing the clock with a coloured tail behind a different hand">
   &nbsp;
-  <img src="Images/261003_Screen1%2B2_Shots.png" width="260" alt="The clock with a yellow tail, and the settings screen">
+  <img src="docs/Images/261003_Screen1%2B2_Shots.png" width="260" alt="The clock with a yellow tail, and the settings screen">
 </p>
 
 > [!IMPORTANT]
@@ -24,7 +24,7 @@
 > ## 🍎 On an iPhone? Get it from the App Store
 > The iPhone version is **not** installed from here. Install it from the App Store:
 >
-> ### [**⬇ SwimSec on the App Store**](https://apps.apple.com/de/app/swimsec/id6818867763?l=en-GB)
+> ### [**⬇ SwimSec on the App Store**](https://apps.apple.com/app/idXXXXXXXXXX)
 
 ## What it does
 
@@ -41,4 +41,4 @@ SwimSec turns your phone into a swim-training pace clock. The dial has 60 stroke
 | Platform | App | Requires | How to install |
 | --- | --- | --- | --- |
 | Android | SwimDroid | Android 15 or later | Download the APK from the [Releases page](../../releases/latest) and install it yourself |
-| iPhone | SwimSec | iOS 17.6 or later | [App Store](https://apps.apple.com/de/app/swimsec/id6818867763?l=en-GB) |
+| iPhone | SwimSec | iOS 17.6 or later | [App Store](https://apps.apple.com/app/idXXXXXXXXXX) |
