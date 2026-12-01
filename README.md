@@ -24,7 +24,7 @@
 > ## 🍎 On an iPhone? Get it from the App Store
 > The iPhone version is **not** installed from here. Install it from the App Store:
 >
-> ### [**⬇ SwimSec on the App Store**](https://apps.apple.com/app/idXXXXXXXXXX)
+> ### [**⬇ SwimSec on the App Store**](https://apps.apple.com/de/app/swimsec/id6818867763?l=en-GB)
 
 ## What it does
 
@@ -41,4 +41,4 @@ SwimSec turns your phone into a swim-training pace clock. The dial has 60 stroke
 | Platform | App | Requires | How to install |
 | --- | --- | --- | --- |
 | Android | SwimDroid | Android 15 or later | Download the APK from the [Releases page](../../releases/latest) and install it yourself |
-| iPhone | SwimSec | iOS 17.6 or later | [App Store](https://apps.apple.com/app/idXXXXXXXXXX) |
+| iPhone | SwimSec | iOS 17.6 or later | [App Store](https://apps.apple.com/de/app/swimsec/id6818867763?l=en-GB) |
